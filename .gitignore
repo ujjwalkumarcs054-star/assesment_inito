@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.categoriser_state.json
+state.json
+sample-data/
+data/
+*.zip
+*.mp4
+*.mov
+*.mkv
