@@ -114,3 +114,7 @@ pyproject.toml
 - Malformed or non-report blocks (such as truncated headers, invalid dates, or HTTP gateway error HTML) are counted as invalid and skipped without aborting ingestion.
 - Standard JVM, Kotlin, Android, and common third-party library prefixes are filtered out when selecting app frames; no app-specific package name is hardcoded. When a trace has no app frames, the root-cause frames are used as a fallback.
 
+
+## AI-tool usage
+
+I used AI coding assistants to inspect dataset edge cases. I reviewed the grouping rules, ran the evaluation and weeks 1–4 ingestion locally, and verified the final output and tests before submitting.
